@@ -1,4 +1,4 @@
-def _fibonacci_iterativo__(n):
+def fibonacci_iterativo(n):
     a, b = 0, 1
     serie= []
     print("inicio de la ejecucion")
@@ -15,9 +15,10 @@ def _fibonacci_iterativo__(n):
 
 
 print("hola papa")
+print("hola jc")
 
 print("calculando el siguiente numero de la serie\n")
-print(_fibonacci_iterativo__(1000))
+print(fibonacci_iterativo(1000))
 print("==========================================\n")
 print("calculando el siguiente numero de la serie\n")
 
